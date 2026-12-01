@@ -199,15 +199,6 @@ div.photo {
   line-height: 1.5;
 }
 
-.reference {
-  margin-top: 20px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 4px 20px;
-  font-size: 15px;
-}
-
 .earlier { font-size: 15px; color: var(--muted); }
 
 /* Footer */
