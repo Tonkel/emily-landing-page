@@ -147,7 +147,6 @@ a:hover { color: var(--ink); }
   font-size: 28px;
   line-height: 1.2;
 }
-.section-label .detail { margin-top: 4px; }
 
 .prose { display: flex; flex-direction: column; gap: 20px; }
 .prose p { max-width: 680px; font-size: 18px; }
