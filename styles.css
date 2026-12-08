@@ -128,14 +128,6 @@ a:hover { color: var(--ink); }
   aspect-ratio: 4 / 5;
   object-fit: cover;
 }
-div.photo {
-  border: 1px dashed #8A968F;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 14px;
-  color: var(--muted);
-}
 
 /* Sections: a label column beside a content column, stacking on a phone */
 
