@@ -190,15 +190,6 @@ div.photo {
 .entry .where { max-width: 680px; font-size: 16px; line-height: 24px; color: var(--muted); }
 .entry > p { margin-top: 16px; max-width: 680px; }
 
-.learned { margin-top: 20px; background: var(--tint); padding: 20px 24px; }
-.learned p {
-  margin-top: 6px;
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 18px;
-  line-height: 1.5;
-}
-
 .earlier { font-size: 15px; color: var(--muted); }
 
 /* Footer */
@@ -211,7 +202,6 @@ div.photo {
   line-height: 1.1;
 }
 .site-footer .lede { margin-top: 16px; max-width: 560px; font-size: 18px; color: var(--on-deep-muted); }
-.site-footer .todo { color: var(--ink); }
 .site-footer .label { color: var(--on-deep-muted); }
 .contact { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px 56px; }
 .contact a {
